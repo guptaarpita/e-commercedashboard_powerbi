@@ -2,6 +2,9 @@
 
 This repository contains a Power BI Dashboard designed to analyze and visualize E-commerce sales performance across different dimensions such as customers, states, product categories, and payment modes.
 
+<img width="1158" height="645" alt="image" src="https://github.com/user-attachments/assets/7251bd3b-2895-4f7c-9b7f-4808855ce851" />
+
+
 🚀 Features
 
 Key Metrics Overview
